@@ -1,0 +1,17 @@
+# Day 1 – DevOps Basics
+
+Started my hands-on DevOps learning journey and practiced the following:
+
+### Topics Covered
+- Ansible: Installed Nginx using an Ansible playbook.
+- Terraform: Created an AWS EC2 instance (`c5.xlarge`).
+- Kubernetes: Created an Nginx Pod.
+- Shell Scripting: Wrote a script to display date and hostname.
+- Jenkins: Created a pipeline for GitHub checkout.
+- GitLab CI/CD: Practiced Git cloning through a CI job.
+- Linux: Practiced basic  commands.
+
+### Tools & Technologies
+ | Ansible | Terraform | AWS | Kubernetes | Bash | Git | GitHub | Jenkins | GitLab CI/CD
+
+Day 1 completed! 🚀
