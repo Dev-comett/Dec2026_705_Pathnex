@@ -1,0 +1,16 @@
+# Day 2 – DevOps Services & Tags
+
+Continued my DevOps hands-on practice with the following tasks:
+
+# Topics Covered
+- Ansible: Installed and enabled Nginx service.
+- Terraform: Created an AWS EC2 instance (`r5.2xlarge`) with custom tags.
+- Kubernetes: Deployed an Nginx Deployment with 2 replicas.
+- Shell Scripting: Practiced disk usage monitoring using `df -h`.
+- Jenkins: Created a Maven build pipeline (Compile, Test & Package).
+- GitLab CI/CD: Implemented Maven build, test, and package stages.
+
+# Tools & Technologies
+Linux | Ansible | Terraform | AWS | Kubernetes | Bash | Maven | Jenkins | GitLab CI/CD
+
+Day 2 completed! 
