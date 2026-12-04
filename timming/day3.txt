@@ -1,0 +1,16 @@
+Day 3 – Users, Security Groups & Environment Variables
+
+Continued my DevOps hands-on practice with the following tasks:
+
+# Topics Covered
+- Ansible: Created a Linux user (`pathnex-admin`).
+- Terraform: Created an AWS Security Group and attached it to an EC2 instance (`r6i.4xlarge`).
+- Kubernetes: Configured environment variables inside an Nginx Pod.
+- Shell Scripting: Wrote a script to check whether a file exists.
+- Jenkins: Created a Node.js CI/CD pipeline (Install, Test & Build).
+- GitLab CI/CD: Implemented Node.js install, test, and build stages.
+
+#Tools & Technologies
+Linux | Ansible | Terraform | AWS | Kubernetes | Bash | Node.js | npm | Jenkins | GitLab CI/CD
+
+Day 3 completed!
