@@ -1,0 +1,15 @@
+#day 4 – Packages, Key Pairs & Services
+
+Continued my DevOps hands-on practice with the following tasks:
+
+#topics covered
+- Ansible: Installed multiple packages (Git and Wget).
+- Terraform: Created an AWS EC2 instance (c6i.8xlarge) using an SSH Key Pair.
+- Kubernetes: Created a ClusterIP Service to expose an application internally.
+- Jenkins: Configured parallel Build and Test stages.
+- GitLab CI/CD: Practiced parallel Maven Build and Test jobs.
+
+#tools & Technologies
+Linux | Ansible | Terraform | AWS | Kubernetes | Git | Wget | Maven | Jenkins | GitLab CI/CD
+
+Day 4 completed! 
