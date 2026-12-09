@@ -1,0 +1,15 @@
+#Day 6 – Debugging Day
+
+Practiced identifying and fixing errors in DevOps configuration files and pipelines.
+
+#Topics Covered
+- Ansible: Fixed syntax and indentation errors in an Nginx installation playbook.
+- Terraform: Debugged EC2 resource configuration and corrected tag syntax.
+- Kubernetes: Fixed YAML syntax errors in a Pod manifest.
+- Jenkins: Debugged pipeline syntax and Maven build and test stages.
+- GitHub Actions: Practiced troubleshooting CI build and test stages.
+
+#Tools & Technologies
+Linux | Ansible | Terraform | AWS | Kubernetes | Maven | Jenkins | GitHub Actions
+
+Day 6 completed!
