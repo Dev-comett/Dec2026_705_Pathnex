@@ -1,0 +1,15 @@
+# Day 5 – Handlers, User Data & Resource Limits
+
+Continued my DevOps hands-on practice with the following tasks:
+
+# Topics Covered
+- Ansible: Used handlers to restart Nginx when configuration files change.
+- Terraform: Created an AWS EC2 instance with User Data to install and start Apache.
+- Kubernetes: Configured CPU and memory resource limits for a Pod.
+- Jenkins: Used environment variables in a pipeline.
+- GitHub Actions: Practiced environment variables in a Maven build workflow.
+
+# Tools & Technologies
+Linux | Ansible | Terraform | AWS | Kubernetes | Bash | Maven | Jenkins | GitHub Actions
+
+Day 5 completed! 🚀

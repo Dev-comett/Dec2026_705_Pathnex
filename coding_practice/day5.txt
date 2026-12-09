@@ -1,0 +1,96 @@
+#day5 - handlers, user data, resource limits
+
+#ansible - handler to restart nginx
+
+
+- name: manage nginx
+  hosts: all
+  become: yes
+
+
+  tasks:
+        - name: update config file
+          copy: 
+            src: index.html
+            dest: /usr/share/nginx/html/index.html
+          notify: restart nginx
+
+  handlers:
+        - name: restart nginx
+          services:
+            name: nginx
+            state: restarted
+
+#terraform - ec2 with user data(c6a.12xlarge)
+
+resource "aws_instance" "pathnexEC2" {
+    ami = "ami-0abcd1234abcd1234"
+    instance_type = "c6a.12xlarge"
+    user_data = <<EOF
+    #!/bin/bash
+    yum install -y httpd
+    systemctl start httpd
+    EOF
+
+
+        tags = {
+            name = "pathnex-EC2"
+
+        }
+
+}
+
+#kubernetes - resource limits
+
+apiversion: v1
+kind: Pod
+metadata:
+    name: pathnex-limited-Pod
+spec:
+    containers:
+        - name: app
+          image: nginx
+          resources:
+            limits:
+                memory: "256Mi"
+                cpu: "500"
+
+#day5 - env variables
+#jenkins pipeline - use env variables
+
+
+pipeline {
+    agent any
+    environment {
+        INSTITUTE_NAME = "Pathnex"
+    }
+    stages {
+        stage('print') {
+            steps {
+                sh 'echo "welcome to $INSTITUTE_NAME DevOps Training"'
+            }
+        }
+        stage('build') {
+            steps {
+                sh 'mvn clean package -dinstitute.name=$INSTITUTE_NAME'
+            }
+        }
+    }
+}
+
+#github CI - use env variables
+
+stages:
+    -build
+
+variables:
+    INSTITUTE_NAME: "Pathnex"
+
+build:
+    stage: build
+    image: maven:3.8.1-jdk-17
+    script:
+        - git https://github.com/Pathnex/sample-java-app.git
+        - cd sample-java-app
+        - echo "Welcome to $INSTITUTE_NAME DevOps Training"
+        - mvn clean package -Dinstitute. name=$INSTITUTE_NAME
