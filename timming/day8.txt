@@ -1,0 +1,16 @@
+# Day 8 – Variables, VPC, Probes & Loops
+
+Continued my DevOps hands-on practice with the following tasks:
+
+#Topics Covered
+- Ansible: Installed multiple packages using variables.
+- Terraform: Created an AWS VPC and Subnet.
+- Kubernetes: Configured Liveness and Readiness Probes.
+- Shell Scripting: Practiced looping through a list of items.
+- Jenkins: Implemented conditional pipeline stages.
+- GitLab CI/CD: Configured conditional build and deploy jobs.
+
+#Tools & Technologies
+Linux | Ansible | Terraform | AWS | Kubernetes | Bash | Jenkins | GitLab CI/CD
+
+Day 8 completed!
