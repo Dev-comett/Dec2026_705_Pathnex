@@ -1,0 +1,54 @@
+#day7 - speed typing
+
+
+1. Ansible: Install nginx
+2. Terraform: EC2 
+3. Kubernetes: Deployment 2 replicas
+4. Shell timer: **20 minutes**
+
+
+#parameterized builds
+
+#jenkins pipeline - parameterized
+
+pipeline {
+    agent any {
+        parameters {
+            string(name: 'ENVIRONMENT', defaultValue: 'dev', description: 'Deployment Enviornment')
+
+        }
+        enviornment {
+            INSTITUTE_NAME = "Pathnex"
+        }
+        stages {
+            stage('checkout'){
+                steps {
+                    git url: 'https://github.com/Pathnex/sample-java-app.git'
+                }
+            }
+                stage('Deploy') {
+                    steps {
+                        sh 'echo "Deployment to $ENVIRONMENT by $INSTITUTE_NAME"' 
+                    }
+                }
+            }
+    }
+        }
+
+
+#github CI - parameterized via variables
+
+stages:
+    - deploy
+
+variables:
+    INSTITUTE_NAME: "Pathnex"
+    ENVIRONMENT: "dev"
+
+    deploy:
+        stage: deploy
+        image: alpine:latest
+        script:
+            - echo "Deploying to $ENVIRONMENT by $INSTITUTE_NAME"
+
+    

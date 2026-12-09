@@ -1,0 +1,16 @@
+# Day 7 – Speed Typing & Parameterized Builds
+
+Practiced writing DevOps configurations within a 20-minute timer and worked on parameterized CI/CD pipelines.
+
+#Topics Covered
+- Ansible: Practiced Nginx installation playbook.
+- Terraform: Practiced EC2 instance configuration.
+- Kubernetes: Created a Deployment with 2 replicas.
+- Shell Scripting: Practiced a 20-minute timer.
+- Jenkins: Created a parameterized pipeline using environment variables.
+- GitLab CI/CD: Used variables to manage deployment environments.
+
+Tools & Technologies
+Linux | Ansible | Terraform | AWS | Kubernetes | Jenkins | GitLab CI/CD
+
+Day 7 completed!
