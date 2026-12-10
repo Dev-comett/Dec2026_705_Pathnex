@@ -1,0 +1,142 @@
+#day8 - variables, VPC, Probes, Loops
+
+#ansible - install packages using variables
+
+- name: install packages for pathnex using variables
+  hosts: all
+  become: yes
+
+
+  vars:
+    pathnex_packages:
+        - tree
+        - unzip
+        - vim
+
+  tasks:
+    - name: install required packages
+      yum:
+        name: "{{pathnex_packages}}"
+        state: present
+
+
+#terraform - create VPC + Subnet
+
+provider "aws" {
+    region = "us-east-1"
+}
+
+resource "aws_vpc" "pathnexVPC" {
+    cidr_block = "10.10.0.0/16"
+
+    tags = {
+        Name = "pathnex-VPC"
+    }
+}
+
+
+resource "aws_subnet" "pathnexSubnet" {
+    vpc_id          = aws_vpc.PathnexVPC.id
+    cidr_block      = "10.10.1.0/24"
+    map_public_ip_on_launch = true
+
+    tags ={
+        Name = "Pathnex-Subnet"
+
+    }
+}
+
+
+#kubernetes - add liveness & readiness Probes
+
+apiversion: v1
+kind: Pod
+metadata:
+    name: pathnex-probe-Pod
+spec:
+    containers:
+        - name: web
+          image: nginx
+          livenessProbe
+            httpGet:
+                path: /
+                port: 80
+              initialDelaySeconds: 5
+            readinessProbe:
+                httpGet:
+                    path: /
+                    port: 80
+                initialDelaySeconds: 3
+
+#shell script - loop through list
+
+#!/bin/bash
+
+for item in pathnex DevOps training; do 
+    echo "Item: $item"
+done
+
+
+#conditional stages
+
+#jenkins pipeline - conditional execution
+
+pipeline {
+    agent any
+    parameters {
+        string(name: 'ENVIRONMENT', deafultValue: 'dev', description: 'Deployment ENVIRONMENT')
+    }
+    environment {
+        INSTITUTE_NAME = "Pathnex"
+    }
+    stages{
+        stage ('checkout') {
+            steps {
+                git branch: 'main', url: 'https://github.com/Pathnex/sample-java-app.git'
+            }
+        }
+        stage('build') {
+            when {
+                branch 'main'
+        
+            }
+            steps {
+                sh 'mvn clean compile'
+            }
+        }
+        stage('deploy') {
+            when {
+                expression {params.ENVIRONMENT == 'dev'}
+            }
+            steps {
+                sh 'echo "Deploying to $ENVIRONMENT by $INSTITUTE_NAME'
+            }
+        }
+    }
+}
+
+#Gitlab CI - conditional jobs
+
+stages:
+    - build
+    - deploy
+
+build:
+    stage: build
+    image: maven:3.8.1-jdk-17
+    script: 
+        - git clone https://github.com/Pathnex/sample-java-app.git
+        - cd sample-java-app
+        - mvn clean compile
+
+    only:
+        - main
+
+    deploy:
+        stage: deploy
+        image: alpine:latest
+        script:
+            - echo "deployment to $CI_ENVIRONMENT_NAME by Pathnex"
+        only:
+            variables:
+                - $CI_ENVIRONMENT_NAME == "dev"
