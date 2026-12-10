@@ -1,0 +1,16 @@
+# Day 9 – Templates, Internet Gateway, ConfigMap & CPU Load
+
+Continued my DevOps hands-on practice with the following tasks:
+
+#Topics Covered
+- Ansible: Used Jinja2 templates to manage configuration files.
+- Terraform: Created an AWS Internet Gateway.
+- Kubernetes: Created a ConfigMap to manage application configuration.
+- Shell Scripting: Wrote a script to check CPU load.
+- Jenkins: Built and archived Maven artifacts.
+- GitLab CI/CD: Configured artifact storage with an expiration period.
+
+#Tools & Technologies
+Linux | Ansible | Jinja2 | Terraform | AWS | Kubernetes | Bash | Maven | Jenkins | GitLab CI/CD
+
+Day 9 completed!
