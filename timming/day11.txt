@@ -1,0 +1,16 @@
+#Day 11 – Database, Outputs, Sidecars & Functions
+
+Continued my DevOps hands-on practice with the following tasks:
+
+#topics covered
+- Ansible: Installed and started MariaDB.
+- Terraform: Created an EC2 instance and displayed its public IP using outputs.
+- Kubernetes: Created a Pod with main and sidecar containers.
+- Shell Scripting: Practiced creating and calling Bash functions.
+- Jenkins: Configured email notifications for successful and failed builds.
+- GitLab CI/CD: Practiced post-build notification steps.
+
+#tools & technologies
+Linux | Ansible | MariaDB | Terraform | AWS | Kubernetes | Bash | Maven | Jenkins | GitLab CI/CD
+
+Day 11 completed!
