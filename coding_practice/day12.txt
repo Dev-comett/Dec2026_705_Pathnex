@@ -1,0 +1,110 @@
+#day12 - file content, RDS skeleton, rolling update, backup
+
+- name: create config file for Pathnex
+  hosts: all
+  become: yes
+
+
+  tasks:
+    - name: write content to file
+      copy:
+        dest: /etc/pathnex.conf
+        content: |
+            Welcome to Pathnex DevOps Training today is day 12
+
+#terraform - RDS skeleton
+
+resource "aws_db_instance" "PathnexRDS" {
+    allocated_storage   =  20
+    engine = "mysql"
+    instance_class = "dt.t3.micro"
+    name = "admin"
+    username = "password123"
+    skip_final_snapshot = true
+}
+
+
+
+#kubernetes - rolling update strategy 
+
+apiVersion: apps/v1
+kind: deployment
+metadata:
+    name: pathnex-rolling
+spec: 
+    replicas: 3
+    strategy:
+        type: rollingupdate
+        rollingupdate:
+            maxsurge: 1
+            maxunavailable: 1
+
+    selector:
+        matchlabels:
+            app: roll
+
+    template:
+        metadata:
+            labels:
+                app: roll
+        spec:
+            containers:
+                - name: web
+                  image: nginx
+
+#shell script — backup directory
+
+#!/bin/bash
+
+SOURCE="/var/log"
+DEST="/backup/pathnex-$(date +%F).tar.gz"
+
+tar -czf $DEST $SOURCE
+echo "Backup created at: $DEST"
+
+
+#Multi-branch Pipelines
+
+#Jenkins Pipeline — Multi-branch
+
+
+pipeline {
+    agent any
+    environment {
+        INSTITUTE_NAME = "Pathnex"
+    }
+    stages {
+        stage('Checkout') {
+            steps {
+                checkout scm
+            }
+        }
+        stage('Build') {
+            steps {
+                sh 'mvn clean compile'
+            }
+        }
+    }
+}
+
+#GitLab CI — Branch Specific Jobs
+You will learn how to **run jobs for specific branches in GitLab CI**.
+
+stages:
+  - build
+
+build-main:
+  stage: build
+  image: maven:3.8.1-jdk-17
+  script:
+    - mvn clean compile
+  only:
+    - main
+
+build-dev:
+  stage: build
+  image: maven:3.8.1-jdk-17
+  script:
+    - mvn clean compile
+  only:
+    - dev                
