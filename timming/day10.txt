@@ -1,0 +1,1 @@
+Today, I worked on Ansible conditional task execution using when, Terraform route table creation and subnet association, Kubernetes Secrets for storing sensitive data, and Bash for loops to print numbers from 1 to 10. I also explored dependency caching in Jenkins and GitLab CI pipelines to reuse Maven dependencies and improve build efficiency.
