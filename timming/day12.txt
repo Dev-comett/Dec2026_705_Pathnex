@@ -1,0 +1,16 @@
+#Day 12 – File Content, RDS, Rolling Updates & Backup
+
+Continued my DevOps hands-on practice with the following tasks:
+
+#Topics Covered
+- Ansible: Created configuration files using the copy module.
+- Terraform: Practiced AWS RDS resource configuration.
+- Kubernetes: Configured Deployment rolling update strategy.
+- Shell Scripting: Created a backup script using tar.
+- Jenkins: Practiced multi-branch pipeline configuration.
+- GitLab CI/CD: Configured branch-specific build jobs for main and dev.
+
+#Tools & Technologies
+Linux | Ansible | Terraform | AWS | RDS | Kubernetes | Bash | Jenkins | GitLab CI/CD
+
+Day 12 completed!
