@@ -1,0 +1,15 @@
+#Day 13 – Fixed DevOps Configuration Files
+
+Practiced debugging and fixing DevOps configuration files across different tools.
+
+#Topics Covered
+- Ansible: Fixed playbook syntax and Nginx installation tasks.
+- Terraform: Corrected EC2 resource configuration.
+- Kubernetes: Fixed Deployment YAML configuration with 2 replicas.
+- Jenkins: Created a matrix build pipeline for Java 8, 11, and 17.
+- GitLab CI/CD: Configured parallel matrix builds for multiple Java versions.
+
+#Tools & Technologies
+Linux | Ansible | Terraform | AWS | Kubernetes | Jenkins | GitLab CI/CD | Java | Maven
+
+Day 13 completed!

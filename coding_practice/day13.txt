@@ -1,0 +1,116 @@
+# Day 13 – Fixed DevOps Configuration Files
+
+
+
+# 1. Ansible — `playbook.yml`
+
+
+- name: Install Nginx
+  hosts: all
+  become: true
+
+  tasks:
+    - name: Ensure Nginx is installed
+      ansible.builtin.yum:
+        name: nginx
+        state: present
+
+
+
+# 2. Terraform — `main.tf`
+
+
+resource "aws_instance" "bad_ec2" {
+  ami           = "ami-REPLACE_WITH_VALID_AMI_ID"
+  instance_type = "c5.large"
+
+  tags = {
+    Name = "Broken"
+  }
+}
+
+
+
+# 3. Kubernetes — `deployment.yaml`
+
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: broken
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: broken
+  template:
+    metadata:
+      labels:
+        app: broken
+    spec:
+      containers:
+        - name: app
+          image: nginx
+
+
+# 4. Jenkins Declarative Pipeline — `Jenkinsfile`
+
+
+pipeline {
+    agent none
+
+    environment {
+        INSTITUTE_NAME = 'Pathnex'
+    }
+
+    stages {
+        stage('Matrix Build') {
+            matrix {
+                axes {
+                    axis {
+                        name 'JAVA_VERSION'
+                        values '8', '11', '17'
+                    }
+                }
+
+                agent {
+                    label "jdk-${JAVA_VERSION}"
+                }
+
+                stages {
+                    stage('Build') {
+                        steps {
+                            sh 'echo "Building with Java $JAVA_VERSION for $INSTITUTE_NAME"'
+                            sh 'java -version'
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+
+# 5. GitLab CI — `.gitlab-ci.yml`
+
+
+stages:
+  - build
+
+build:
+  stage: build
+
+  parallel:
+    matrix:
+      - JAVA_VERSION: ["8", "11", "17"]
+
+  image: "maven:3.8.1-jdk-${JAVA_VERSION}"
+
+  script:
+    - echo "Building with Java ${JAVA_VERSION}"
+    - java -version
+    - mvn -B verify
+
+
+
