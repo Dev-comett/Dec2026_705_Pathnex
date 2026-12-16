@@ -1,0 +1,16 @@
+#Day 14 – DevOps Mini Project
+
+Completed a mini project combining multiple DevOps tools and technologies.
+
+#topics Covered
+- Terraform: Created AWS infrastructure including VPC, Subnet, Internet Gateway, Route Table, and EC2.
+- Ansible: Installed Nginx and deployed a custom HTML file.
+- Kubernetes: Created an application Deployment and Service.
+- Shell Scripting: Monitored CPU, memory, and disk usage.
+- Jenkins: Configured a scheduled build pipeline using cron.
+- GitLab CI/CD: Practiced scheduled Maven build pipelines.
+
+#Tools & Technologies
+Linux | Ansible | Terraform | AWS | Kubernetes | Bash | Maven | Jenkins | GitLab CI/CD
+
+Day 14 completed! 
