@@ -1,0 +1,16 @@
+Day 15 – Java, S3 Bucket, CronJob & File Reader
+
+Continued my DevOps hands-on practice with the following tasks:
+
+Topics Covered
+- Ansible: Installed Java 11 and configured JAVA_HOME.
+- Terraform: Created an AWS S3 bucket.
+- Kubernetes: Created a CronJob to execute scheduled tasks.
+- Shell Scripting: Practiced reading files line by line.
+- Jenkins: Configured Slack notifications for successful and failed builds.
+- GitLab CI/CD: Integrated Slack notifications into the build pipeline.
+
+Tools & Technologies
+Linux | Ansible | Java | Terraform | AWS S3 | Kubernetes | Bash | Jenkins | GitLab CI/CD | Slack
+
+Day 15 completed!
