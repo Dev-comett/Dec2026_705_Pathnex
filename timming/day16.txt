@@ -1,0 +1,16 @@
+#Day 17 – Loops, ALB, Namespace & Top Processes
+
+Continued my DevOps hands-on practice with the following tasks:
+
+#Topics Covered
+- Ansible: Created multiple Linux users using loops.
+- Terraform: Created an AWS Application Load Balancer (ALB).
+- Kubernetes: Created a Namespace and Deployment with 2 replicas.
+- Shell Scripting: Identified the top 5 memory-consuming processes.
+- Jenkins: Simulated deployments using parameterized environments.
+- GitLab CI/CD: Practiced deployment simulation using CI variables.
+
+#Tools & Technologies
+Linux | Ansible | Terraform | AWS | ALB | Kubernetes | Bash | Jenkins | GitLab CI/CD
+
+Day 17 completed!
