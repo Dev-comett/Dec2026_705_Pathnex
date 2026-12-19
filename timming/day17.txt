@@ -1,0 +1,16 @@
+# Day 17 – Ansible Roles, DynamoDB, StatefulSet & Service Check
+
+Continued my DevOps hands-on practice with the following tasks:
+
+### Topics Covered
+- Ansible: Practiced Ansible Roles and role directory structure.
+- Terraform: Created an AWS DynamoDB table.
+- Kubernetes: Created a StatefulSet with 2 replicas.
+- Shell Scripting: Checked service status using systemctl.
+- Jenkins: Practiced artifact promotion with manual approval.
+- GitLab CI/CD: Configured artifact promotion using manual jobs.
+
+### Tools & Technologies
+Linux | Ansible | Terraform | AWS DynamoDB | Kubernetes | Bash | Maven | Jenkins | GitLab CI/CD
+
+Day 17 completed!
