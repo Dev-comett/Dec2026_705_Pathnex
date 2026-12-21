@@ -1,0 +1,16 @@
+# Day 18 – Facts, Variables, Node Affinity & Log Archiving
+
+Continued my DevOps hands-on practice with the following tasks:
+
+### Topics Covered
+- Ansible: Gathered and displayed system facts.
+- Terraform: Practiced variables, outputs, and tfvars.
+- Kubernetes: Configured Node Affinity for Pod scheduling.
+- Shell Scripting: Archived system log files using tar.
+- Jenkins: Practiced rollback simulation on deployment failure.
+- GitLab CI/CD: Simulated deployment rollback using after_script.
+
+### Tools & Technologies
+Linux | Ansible | Terraform | AWS | Kubernetes | Bash | Jenkins | GitLab CI/CD
+
+Day 18 completed!

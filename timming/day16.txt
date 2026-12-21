@@ -1,4 +1,4 @@
-#Day 17 – Loops, ALB, Namespace & Top Processes
+#Day 16 – Loops, ALB, Namespace & Top Processes
 
 Continued my DevOps hands-on practice with the following tasks:
 
