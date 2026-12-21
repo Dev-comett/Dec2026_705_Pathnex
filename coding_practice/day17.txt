@@ -1,0 +1,119 @@
+#day 17 - Ansible Role, DynamoDB, StatefulSet, Service Check
+
+#create:
+#roles/
+#    pathnex/
+#    handlers/main.yml
+#    templates/
+#    vars/main.yml
+
+Example task file:
+---
+- name: Install https
+yum:
+    name: httpd
+    state: present
+
+#terraform - DynamoDB Table
+
+resource "aws_dynamoDB_table" "pathnexTable" {
+    billing_mode = "Pay_per_request"
+    hash_key = "ID"
+
+    attribute {
+        name = "ID"
+        type = "S"
+
+    }
+    tags = {
+        Name = "Path nex-DDB"
+    }
+}
+
+
+#kubernetes - StatefulSet
+
+apiVersion: apps/v1
+kind: statefulsets
+metadata:
+    name: pathnex-db
+spec:
+    serviceName: "Pathnex"
+    replicas:2
+    selector:
+        matchLabels:
+            app: pathnex-db
+    template:
+        metadata:
+            labels:
+                app: pathnex-db
+        spec:
+            containers:
+                - name: db
+                imaege: mysql
+                env:
+                - name: MYSQL_ROOT_PASSWORD
+                value: "Pathnex123"
+
+#shell script - check service running
+
+#!/bin/bash
+
+SERVICE="sshd"
+
+if systemctl is-active --quiet $SERVICE; then
+    echo "$SERVICE is running"
+else
+    echo "$SERVICE is NOT running"
+
+fi
+
+
+#artifacts promotion
+
+#jenkins pipeline - promote artifacts
+
+pipeline {
+    agent any
+    environment {
+        INSTITUTE_NAME = "Pathnex"
+
+    }
+    stages {
+        stage('Build'){
+            steps{
+                sh 'mvn clean package'
+            }
+        }
+        stage ('Promote') {
+            steps {
+                input message: "Promote artifacts to staging?"
+                sh 'echo"Promoting artifacts for $INSTITUTE_NAME"'
+            }
+        }
+    }
+}
+
+
+#gitlab CI - artifacts promotion
+
+stages: 
+    -Build
+    -promote
+build:
+    stage: build
+    image: maven:3.8.1-jdk-17
+    script:
+        - mvn clean package
+    artifacts:
+    paths: 
+        -target/*.jar
+        expire_in: 1 week
+
+promote:
+  stage: promote
+  image: alpine:latest
+  script:
+    - echo "Promoting artifacts for Pathnex"
+  when: manual
+
