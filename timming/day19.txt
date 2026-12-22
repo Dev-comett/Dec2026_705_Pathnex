@@ -1,0 +1,16 @@
+#Day 19 – Git Deployment, RDS, Rolling Updates & Manual Approval
+
+Continued my DevOps hands-on practice with the following tasks:
+
+#Topics Covered
+- Ansible: Installed Git and cloned an application repository.
+- Terraform: Created an AWS RDS MySQL database skeleton.
+- Kubernetes: Configured Deployment rolling update strategy with 3 replicas.
+- Shell Scripting: Checked internet connectivity using ping.
+- Jenkins: Implemented a manual deployment approval stage.
+- GitLab CI/CD: Configured a manual deployment approval job.
+
+#Tools & Technologies
+Linux | Ansible | Terraform | AWS RDS | Kubernetes | Bash | Jenkins | GitLab CI/CD | Git
+
+Day 19 completed!
