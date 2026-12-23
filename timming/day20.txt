@@ -1,0 +1,15 @@
+# Day 20 – DevOps Debugging & Configuration Practice
+
+Continued my DevOps hands-on practice with debugging and reviewing configuration files:
+
+#Topics Covered
+- Ansible: Practiced Apache HTTP Server installation using a playbook.
+- Terraform: Reviewed AWS EC2 instance resource configuration.
+- Kubernetes: Worked with Deployment YAML, replicas, selectors, and container ports.
+- Jenkins: Practiced Git checkout and secure credential handling using Jenkins credentials.
+- GitLab CI/CD: Checked API key configuration and handled missing credentials in pipeline jobs.
+
+#Tools & Technologies
+Linux | Ansible | Terraform | AWS EC2 | Kubernetes | Jenkins | GitLab CI/CD | Git
+
+Day 20 completed!
