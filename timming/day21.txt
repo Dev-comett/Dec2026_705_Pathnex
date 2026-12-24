@@ -1,0 +1,16 @@
+#Day 21 – Speed Typing Level 2 & Multi-Environment Deployment
+
+Continued my DevOps hands-on practice with the following tasks:
+
+#Topics Covered
+- Ansible: Installed Nginx and configured the service to start automatically.
+- Terraform: Created an AWS EC2 instance in the ap-south-1 region with custom tags.
+- Kubernetes: Deployed Nginx using a Deployment with 3 replicas.
+- Shell Scripting: Displayed system date, uptime, and disk usage.
+- Jenkins: Practiced multi-environment deployment across Dev, Staging, and Production with manual approvals.
+- GitLab CI/CD: Configured multi-environment deployment jobs with manual approvals for Staging and Production.
+
+#Tools & Technologies
+Linux | Ansible | Terraform | AWS EC2 | Kubernetes | Bash | Jenkins | GitLab CI/CD
+
+Day 21 completed!
