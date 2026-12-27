@@ -1,0 +1,16 @@
+#Day 22 – Handlers, Security Groups, DaemonSets & Disk Monitoring
+
+Continued my DevOps hands-on practice with the following tasks:
+
+#Topics Covered
+- Ansible: Used handlers to restart Nginx when configuration changes.
+- Terraform: Created an AWS Security Group with HTTP ingress rules.
+- Kubernetes: Configured a DaemonSet to run a monitoring container on nodes.
+- Shell Scripting: Monitored root filesystem disk usage using df and awk.
+- Jenkins: Practiced Git polling and tag-based build triggers.
+- GitLab CI/CD: Configured tag-based pipeline execution using Git tags.
+
+#Tools & Technologies
+Linux | Ansible | Terraform | AWS Security Groups | Kubernetes | Bash | Jenkins | GitLab CI/CD | Git
+
+Day 22 completed!
