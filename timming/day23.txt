@@ -1,0 +1,16 @@
+# Day 23 – User Management, Elastic IP, HPA & Docker Integration
+
+Continued my DevOps hands-on practice with the following tasks:
+
+#Topics Covered
+- Ansible: Created users with custom comments.
+- Terraform: Assigned an Elastic IP to an AWS EC2 instance with tags.
+- Kubernetes: Configured Horizontal Pod Autoscaler (HPA) based on CPU utilization.
+- Shell Scripting: Identified and terminated a high-CPU process.
+- Jenkins: Built Docker images with environment-specific tags and labels.
+- GitLab CI/CD: Integrated Docker image builds using Docker-in-Docker.
+
+#Tools & Technologies
+Linux | Ansible | Terraform | AWS EC2 | Elastic IP | Kubernetes | HPA | Bash | Docker | Jenkins | GitLab CI/CD
+
+Day 23 completed!
