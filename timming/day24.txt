@@ -1,0 +1,16 @@
+# Day 24 – Templates, ALB Listener, PV/PVC & Automated Testing
+
+Continued my DevOps hands-on practice with the following tasks:
+
+#Topics Covered
+- Ansible: Deployed configuration files using Jinja2 templates.
+- Terraform: Configured an AWS Application Load Balancer (ALB) HTTP listener.
+- Kubernetes: Created Persistent Volume (PV) and Persistent Volume Claim (PVC) for storage management.
+- Shell Scripting: Built a menu-driven program using loops and case statements.
+- Jenkins: Created an automated pipeline for unit and integration testing with post-build actions.
+- GitLab CI/CD: Configured separate unit and integration testing stages using Maven.
+
+#Tools & Technologies
+Linux | Ansible | Jinja2 | Terraform | AWS ALB | Kubernetes | PV | PVC | Bash | Maven | Jenkins | GitLab CI/CD
+
+Day 24 completed!
